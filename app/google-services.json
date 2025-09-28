@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "742160207140",
+    "project_id": "qrcodebasedbusticket",
+    "storage_bucket": "qrcodebasedbusticket.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:742160207140:android:5340cfa67608de966d37b1",
+        "android_client_info": {
+          "package_name": "com.example.qrcodebasedbussticketbookingsystem"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "742160207140-4371c56d233mnlea0jvlhaot5avvvb4a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7WjK3N28h1dSKypUNJDE7qAAtQUp-fAc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "742160207140-4371c56d233mnlea0jvlhaot5avvvb4a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
